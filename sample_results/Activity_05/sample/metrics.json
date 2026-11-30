@@ -1,0 +1,30 @@
+{
+  "dataset": "Labeled Faces in the Wild (min_faces_per_person=70, resize=0.4)",
+  "n_samples": 1288,
+  "n_features": 1850,
+  "image_dimensions": [
+    50,
+    37
+  ],
+  "n_classes": 7,
+  "class_names": [
+    "Ariel Sharon",
+    "Colin Powell",
+    "Donald Rumsfeld",
+    "George W Bush",
+    "Gerhard Schroeder",
+    "Hugo Chavez",
+    "Tony Blair"
+  ],
+  "train_samples": 1030,
+  "test_samples": 258,
+  "components": 150,
+  "whiten": true,
+  "cumulative_variance_at_components": 0.9456145167350769,
+  "components_for_90_percent": 85,
+  "test_accuracy": 0.8488372093023255,
+  "misclassified_test_faces": 39,
+  "pca_seconds": 0.243,
+  "svm_fit_predict_seconds": 0.175,
+  "classification_report": "C:\\Users\\user\\Desktop\\Computer Vision Lab Activities\\sample_results\\Activity_05\\sample\\classification_report.txt"
+}

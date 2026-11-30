@@ -1,0 +1,18 @@
+{
+  "width": 810,
+  "height": 1080,
+  "otsu_threshold": 117.0,
+  "region_seed_xy": [
+    405,
+    540
+  ],
+  "region_seed_intensity": 68,
+  "region_tolerance": 18,
+  "region_grown_pixels": 11078,
+  "watershed_connected_foreground_regions": 29,
+  "semantic_pixel_counts_by_class": {
+    "__background__": 486392,
+    "bus": 284534,
+    "person": 103874
+  }
+}

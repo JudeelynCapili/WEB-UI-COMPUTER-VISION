@@ -1,0 +1,21 @@
+{
+  "opencv_version": "4.14.0",
+  "hessian_threshold": 400,
+  "comparisons": {
+    "SIFT": {
+      "keypoints": 6276,
+      "descriptor_shape": [
+        6276,
+        128
+      ]
+    },
+    "ORB": {
+      "keypoints": 1000,
+      "descriptor_shape": [
+        1000,
+        32
+      ]
+    }
+  },
+  "SURF_status": "This OpenCV build has no xfeatures2d.SURF_create. Install an OpenCV-contrib build with nonfree SURF enabled, or use the ORB/SIFT comparisons saved by this activity."
+}

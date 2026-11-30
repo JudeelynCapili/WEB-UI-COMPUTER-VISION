@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbf6fb"><title>Vision Atelier — CSST 106</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="Vision Atelier home"><span class="brand-mark">v.</span><span>vision<span class="brand-light">atelier</span><small>COMPUTER VISION LAB</small></span></a>
+    <div class="side-label">COURSE WORKSPACE</div>
+    <nav id="labNav" aria-label="Laboratory activities"></nav>
+    <div class="side-bottom"><div class="profile"><div class="avatar">JM</div><div><b>Judeelyn M. Capili</b><span>BSCS 4A · CSST 106</span></div></div><div class="side-note"><span class="status-dot"></span> Your work stays in this browser</div></div>
+  </aside>
+  <main class="main" id="home">
+    <header class="topbar"><div class="crumb">COURSE / <b>COMPUTER VISION</b></div><div class="top-actions"><span class="term">1ST SEMESTER · 2026–27</span><a class="report-link" href="sample_results/sample-lab-report.html">Sample results <span>↗</span></a><a class="report-link" href="lab-report.html">Report template <span>↗</span></a></div></header>
+    <section class="welcome"><div class="welcome-copy"><div class="eyebrow"><span></span> YOUR LABORATORY NOTEBOOK</div><h1>See the image<br><em>in a new light.</em></h1><p>A considered space for exploring computer vision, one experiment at a time.</p><div class="student-line"><b>Capili, Judeelyn M.</b><i></i> BSCS 4A <i></i> CSST 106 · Computer Vision</div></div><div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-chip">01 <span>IMAGE STUDY</span></div><div class="art-caption">OBSERVE<br>· TRANSFORM ·<br>UNDERSTAND</div><div class="art-spark">✳</div></div></section>
+    <section class="summary-row"><div class="summary-card"><span class="summary-icon">✦</span><div><b>7</b><span>LAB ACTIVITIES</span></div></div><div class="summary-card"><span class="summary-icon">◉</span><div><b>Interactive</b><span>IN-BROWSER STUDIES</span></div></div><div class="summary-card"><span class="summary-icon">⌘</span><div><b>One workspace</b><span>ALL COURSE MODULES</span></div></div><div class="summary-note">Choose an activity to open its workspace. Upload an image to begin.</div></section>
+    <section class="workspace-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Laboratory activities</h2><p>Seven experiments, thoughtfully organized for review.</p></div><span class="collection-count">01 — 07</span></section>
+    <section class="activity-grid" id="activityGrid"></section>
+    <section class="lab-workspace" id="labWorkspace" hidden>
+      <div class="workspace-title"><button class="back-button" id="backToCollection">← All activities</button><div id="activityTitle"></div></div>
+      <div class="workbench" id="workbench"></div>
+    </section>
+    <footer><span>VISION ATELIER <i>·</i> CSST 106</span><span>Made for careful observation <b>✳</b></span></footer>
+  </main>
+</div>
+<input id="imageInput" type="file" accept="image/*" hidden><input id="multiInput" type="file" accept="image/*" multiple hidden>
+<script src="app.js"></script>
+</body></html>
